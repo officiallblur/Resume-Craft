@@ -119,11 +119,11 @@ export default function DetailsForm({ data, onChange }: DetailsFormProps) {
           </div>
           <div className="space-y-5">
             {[
-              { label: 'Full Name', field: 'fullName', type: 'text', placeholder: 'Alexander Sterling' },
-              { label: 'Email Address', field: 'email', type: 'email', placeholder: 'a.sterling@executive.com' },
-              { label: 'Phone Number', field: 'phone', type: 'tel', placeholder: '+1 (555) 000-0000' },
-              { label: 'Location', field: 'location', type: 'text', placeholder: 'London, United Kingdom' },
-              { label: 'Portfolio URL', field: 'portfolioUrl', type: 'url', placeholder: 'https://alexandersterling.com' },
+              { label: 'Full Name', field: 'fullName', type: 'text', placeholder: 'Adaeze Okafor' },
+              { label: 'Email Address', field: 'email', type: 'email', placeholder: 'adaeze.okafor@executive.ng' },
+              { label: 'Phone Number', field: 'phone', type: 'tel', placeholder: '+234 803 456 7890' },
+              { label: 'Location', field: 'location', type: 'text', placeholder: 'Lagos, Nigeria' },
+              { label: 'Portfolio URL', field: 'portfolioUrl', type: 'url', placeholder: 'https://adaezeokafor.ng' },
             ].map((item) => (
               <div key={item.field} className="space-y-1.5">
                 <label className="text-xs font-bold text-on-surface-variant/60 uppercase tracking-widest">
@@ -178,7 +178,7 @@ export default function DetailsForm({ data, onChange }: DetailsFormProps) {
                       value={exp.company}
                       onChange={(e) => updateExperience(exp.id, 'company', e.target.value)}
                       className="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all px-4 py-3 text-sm"
-                      placeholder="Lumina Global Holdings"
+                      placeholder="Interswitch Group"
                     />
                   </div>
                   <div className="space-y-1.5">
@@ -206,7 +206,7 @@ export default function DetailsForm({ data, onChange }: DetailsFormProps) {
                       value={exp.accomplishments}
                       onChange={(e) => updateExperience(exp.id, 'accomplishments', e.target.value)}
                       className="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all px-4 py-3 text-sm resize-none"
-                      placeholder="Describe how you scaled the business or led transformation..."
+                      placeholder="Describe how you led expansion, improved operations, or delivered measurable impact across Nigeria or West Africa..."
                       rows={3}
                     />
                   </div>
@@ -280,7 +280,7 @@ export default function DetailsForm({ data, onChange }: DetailsFormProps) {
                     value={edu.degree}
                     onChange={(e) => updateEducation(edu.id, 'degree', e.target.value)}
                     className="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all px-4 py-3 text-sm"
-                    placeholder="MBA, International Business"
+                    placeholder="MBA, Strategic Management"
                   />
                 </div>
                 <div className="space-y-1.5">
@@ -290,7 +290,7 @@ export default function DetailsForm({ data, onChange }: DetailsFormProps) {
                     value={edu.institution}
                     onChange={(e) => updateEducation(edu.id, 'institution', e.target.value)}
                     className="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all px-4 py-3 text-sm"
-                    placeholder="Oxford University"
+                    placeholder="Lagos Business School"
                   />
                 </div>
               </React.Fragment>

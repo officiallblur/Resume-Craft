@@ -20,35 +20,16 @@ const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
 
 const initialData: ResumeData = {
   personalInfo: {
-    fullName: 'Chidi Okoro',
-    email: 'c.okoro@executive.ng',
-    phone: '+234 803 000 0000',
-    location: 'Lagos, Nigeria',
-    portfolioUrl: 'https://chidiokoro.me',
+    fullName: '',
+    email: '',
+    phone: '',
+    location: '',
+    portfolioUrl: '',
   },
-  workExperience: [
-    {
-      id: '1',
-      jobTitle: 'Chief Operating Officer',
-      company: 'Sterling Fintech Solutions',
-      startDate: '2019-05',
-      endDate: 'Present',
-      accomplishments: 'Spearheaded the digital transformation of core banking operations, resulting in a 45% increase in transaction volume. Led a cross-functional team of 150+ to deploy AI-driven fraud detection systems, saving $12M annually. Orchestrated market expansion into 4 West African countries, securing $25M in Series B funding.',
-    },
-  ],
-  education: [
-    {
-      id: '1',
-      degree: 'MBA, Strategic Management',
-      institution: 'Lagos Business School',
-    },
-  ],
-  skills: [
-    { id: '1', name: 'Strategic Leadership', level: 98 },
-    { id: '2', name: 'Operational Excellence', level: 95 },
-    { id: '3', name: 'Digital Transformation', level: 92 },
-  ],
-  professionalSummary: 'Visionary Executive Leader with 15+ years of experience driving large-scale digital innovation and strategic transformation within the African fintech landscape. Expert in orchestrating high-stakes operational overhauls, scaling pan-African businesses, and delivering quantifiable ROI through disruptive technology integration and agile leadership.',
+  workExperience: [],
+  education: [],
+  skills: [],
+  professionalSummary: '',
 };
 
 export default function App() {
